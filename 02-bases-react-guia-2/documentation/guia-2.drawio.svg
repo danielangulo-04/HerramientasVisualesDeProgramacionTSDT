@@ -1,0 +1,438 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" style="background: transparent; background-color: transparent;" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="803px" height="490px" viewBox="-0.5 -0.5 803 490" content="&lt;mxfile&gt;&lt;diagram id=&quot;KdBQzjsAT2_d_JpJBAiA&quot; name=&quot;Page-1&quot;&gt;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&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <defs/>
+    <g>
+        <g>
+            <rect x="31" y="270" width="60" height="30" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 58px; height: 1px; padding-top: 285px; margin-left: 32px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Operador ternario
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="61" y="289" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Operador t...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="191" y="270" width="60" height="30" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 58px; height: 1px; padding-top: 285px; margin-left: 192px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Listas
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="221" y="289" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Listas
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="191" y="330" width="60" height="30" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 58px; height: 1px; padding-top: 345px; margin-left: 192px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Mapping
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="221" y="349" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Mapping
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="241" y="370" width="60" height="30" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 58px; height: 1px; padding-top: 385px; margin-left: 242px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Join
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="271" y="389" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Join
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="141" y="370" width="60" height="30" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 58px; height: 1px; padding-top: 385px; margin-left: 142px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Acceso [i]
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="171" y="389" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Acceso [i]
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 121 470 L 121 230" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="2 6" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 311 470 L 311 230" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="2 6" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="366" y="270" width="60" height="30" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 58px; height: 1px; padding-top: 285px; margin-left: 367px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Objetos Literales
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="396" y="289" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Objetos Li...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="511" y="270" width="60" height="30" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 58px; height: 1px; padding-top: 285px; margin-left: 512px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Interfaces
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="541" y="289" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Interfaces
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 471 470 L 471 230" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="2 6" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 631 470 L 631 230" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="2 6" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 801 470 L 801 230" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="2 6" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="681" y="270" width="60" height="30" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 58px; height: 1px; padding-top: 285px; margin-left: 682px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Funciones
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="711" y="289" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Funciones
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="641" y="310" width="60" height="50" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 58px; height: 1px; padding-top: 335px; margin-left: 643px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Flecha
+                                    <font style="color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127));">
+                                        ()=&gt;{}
+                                    </font>
+                                    <div>
+                                        <font style="color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127));">
+                                            ()=
+                                        </font>
+                                        <font style="color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127));">
+                                            &gt;
+                                        </font>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="643" y="339" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px">
+                        Flecha ()=...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="701" y="310" width="80" height="70" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 78px; height: 1px; padding-top: 345px; margin-left: 703px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Tradicionales
+                                    <div>
+                                        <font style="color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127));">
+                                            function X(){
+                                        </font>
+                                    </div>
+                                    <div>
+                                        <font style="color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127));">
+                                            return y
+                                        </font>
+                                    </div>
+                                    <div>
+                                        <font style="color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127));">
+                                            }
+                                        </font>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="703" y="349" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px">
+                        Tradicionales...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="506" y="320" width="70" height="90" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 68px; height: 1px; padding-top: 365px; margin-left: 508px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    <font color="#808080" style="color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127));">
+                                        interface X{
+                                    </font>
+                                    <div>
+                                        <font color="#808080" style="color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127));">
+                                            y1:z1,
+                                        </font>
+                                    </div>
+                                    <div>
+                                        <font color="#808080" style="color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127));">
+                                            y2: z2
+                                        </font>
+                                    </div>
+                                    <div>
+                                        <font color="#808080" style="color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127));">
+                                            ...
+                                        </font>
+                                    </div>
+                                    <div>
+                                        <font color="#808080" style="color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127));">
+                                            yn:zn
+                                        </font>
+                                    </div>
+                                    <div>
+                                        <font color="#808080" style="color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127));">
+                                            }
+                                        </font>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="508" y="369" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px">
+                        interface X...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="331" y="320" width="130" height="90" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 128px; height: 1px; padding-top: 365px; margin-left: 333px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    <font color="#808080" style="color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127));">
+                                        const NAME_OBJECT
+                                    </font>
+                                    <font style="color: light-dark(rgb(204, 204, 204), rgb(62, 62, 62));">
+                                        :
+                                    </font>
+                                    <font style="color: light-dark(rgb(230, 230, 230), rgb(39, 39, 39));">
+                                        interface
+                                    </font>
+                                    <font color="#808080" style="color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127));">
+                                        = {
+                                    </font>
+                                    <div>
+                                        <font color="#808080" style="color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127));">
+                                            }
+                                        </font>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="333" y="369" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px">
+                        const NAME_OBJECT:int...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="31" y="340" width="60" height="70" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 58px; height: 1px; padding-top: 375px; margin-left: 33px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    <font style="color: light-dark(rgb(255, 179, 102), rgb(130, 65, 0));">
+                                        if (
+                                    </font>
+                                    <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                                        CONDITION
+                                    </font>
+                                    <font style="color: light-dark(rgb(255, 179, 102), rgb(130, 65, 0));">
+                                        ){
+                                    </font>
+                                    <div>
+                                        <font>
+                                            <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                                                HACER_SI
+                                            </font>
+                                            <br/>
+                                        </font>
+                                        <div>
+                                            <font style="color: light-dark(rgb(255, 179, 102), rgb(130, 65, 0));">
+                                                }
+                                            </font>
+                                            <div>
+                                                <font style="color: light-dark(rgb(255, 179, 102), rgb(130, 65, 0));">
+                                                    else
+                                                </font>
+                                            </div>
+                                            <div>
+                                                <font style="color: light-dark(rgb(255, 179, 102), rgb(130, 65, 0));">
+                                                    {
+                                                </font>
+                                            </div>
+                                            <div>
+                                                <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                                                    SI_NO
+                                                </font>
+                                            </div>
+                                            <div>
+                                                <font style="color: light-dark(rgb(255, 179, 102), rgb(130, 65, 0));">
+                                                    }
+                                                </font>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="33" y="379" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px">
+                        if (CONDIT...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 1 470 L 1 230" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="2 6" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <image x="30.5" y="-0.5" width="245" height="197" xlink:href="data:image/png;base64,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" preserveAspectRatio="none"/>
+        </g>
+        <g>
+            <rect x="31" y="420" width="60" height="70" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 58px; height: 1px; padding-top: 455px; margin-left: 33px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    CONDITION?HACER_SI:SI_NO
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="33" y="459" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px">
+                        CONDITION?...
+                    </text>
+                </switch>
+            </g>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.drawio.com/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Text is not SVG - cannot display
+            </text>
+        </a>
+    </switch>
+</svg>
